@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = "file://${GO_INSTALL}/LICENSE;md5=ae715d918e7e66fd3aaecde1191
 GO_IMPORT = "github.com/hashicorp/consul"
 GO_INSTALL = "src/${GO_IMPORT}/"
 
-SRC_URI = "git://${GO_IMPORT}.git;branch=main;protocol=https;destsuffix=${GO_SRCURI_DESTSUFFIX} \
+SRC_URI = "git://${GO_IMPORT}.git;tag=v1.21.5;nobranch=1;protocol=https;destsuffix=${GO_SRCURI_DESTSUFFIX} \
            file://consul.service \
           "
 SRCREV = "3261d11abc0ae8fa92ac15acff71192ee026abf4"
